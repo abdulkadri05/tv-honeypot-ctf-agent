@@ -1,0 +1,12 @@
+# flaghunter configuration. All optional; these are the defaults.
+ollama_url: http://localhost:11434
+model: qwen2.5-coder:7b     # also good: llama3.1:8b, qwen2.5-coder:14b (needs more RAM)
+temperature: 0.2
+max_steps: 40
+command_timeout: 120
+image: flaghunter:latest
+network: bridge             # the CLI uses 'none' automatically for file-only challenges
+mem_limit: 2g
+cpus: "2"
+flag_patterns:
+  - '[A-Za-z0-9_]{2,16}\{[^}\r\n]{1,256}\}'

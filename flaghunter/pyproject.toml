@@ -1,0 +1,15 @@
+[project]
+name = "flaghunter"
+version = "2.0.0"
+description = "Autonomous CTF-solving agent (local LLM + Docker sandbox)"
+requires-python = ">=3.9"
+
+[project.scripts]
+flaghunter = "ctfagent.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ctfagent"]

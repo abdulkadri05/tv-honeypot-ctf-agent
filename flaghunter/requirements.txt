@@ -1,0 +1,3 @@
+# The agent itself uses only the Python standard library.
+# Optional: PyYAML, only if you want a YAML config file instead of JSON.
+PyYAML>=6.0 ; python_version >= "3.8"

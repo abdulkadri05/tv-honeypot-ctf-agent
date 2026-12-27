@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+runs/
+
+# android
+*.apk
+.gradle/
+build/
+local.properties
+
+# os
+.DS_Store
